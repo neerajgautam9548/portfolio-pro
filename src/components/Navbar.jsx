@@ -123,8 +123,9 @@ export default function Navbar({ isLightTheme, toggleTheme }) {
           </button>
 
           <a
-            href="#contact"
-            onClick={(e) => handleLinkClick(e, '#contact')}
+            href={resumeDownload}
+                download="Neeraj_Gautam_Resume.pdf"
+            // onClick={(e) => handleLinkClick(e, '#contact')}
             className="flex items-center space-x-2 px-5 py-2 text-xs font-bold uppercase tracking-wider text-white bg-gradient-to-r from-[#3B82F6] to-[#8B5CF6] rounded-full hover:shadow-lg hover:shadow-blue-500/25 hover:scale-[1.04] active:scale-[0.98] transition-all"
           >
             <Download size={14} />
